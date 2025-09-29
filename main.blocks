@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="[Th}9{cw0[Aq+@,-LqRL" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="basic_show_icon" id="*D5}{[V.l%BI]HbT=Lpk"><field name="i">IconNames.Pitchfork</field></block></statement></block></xml>
